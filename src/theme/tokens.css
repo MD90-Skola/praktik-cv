@@ -1,0 +1,58 @@
+:root {
+    /* ===== Globala tokens ===== */
+    --radius: 14px;
+    --shadow-md: 0 18px 60px rgba(0,0,0,.35);
+
+    /* Light mode (placeholder) */
+    --bg: #f6f7f9;
+    --text: #0f1419;
+    --muted: #6d7782;
+    --border: #e7ebf0;
+
+    /* Knappfärger light */
+    --btn-primary: #4db5da;
+    --btn-primary-hover: #36809a;
+    --btn-text: #0b1220;
+
+    --btn-neutral: #ffffff;
+    --btn-neutral-hover: #f2f4f7;
+    --btn-neutral-text: #0f1419;
+
+    --bg-image: none;
+}
+
+/* ===== DARK MODE – SKINPORT ===== */
+:root[data-theme="dark"] {
+    /* Bas */
+    --bg: #222526;
+    --text: #e7ecf2;
+    --muted: #9aa3ad;
+    --border: #2e3336;
+
+    /* Bakgrundsbild */
+    --bg-image: url("/underwater-dark.svg");
+
+    /* Accordion */
+    --acc-head: #2b2f30;       /* header stängd */
+    --acc-head-hover: #323738; /* header hover */
+    --acc-head-open: #323738;  /* header öppen */
+    --acc-body-open: #2b2f30;  /* body öppen */
+    --chevron-hover: #ff5a5a;  /* pil röd */
+
+    /* Knappar */
+    --btn-primary: #4db5da;
+    --btn-primary-hover: #36809a;
+    --btn-text: #0b1220;
+
+    --btn-neutral: #2b2f30;
+    --btn-neutral-hover: #323738;
+    --btn-neutral-text: #e7ecf2;
+
+    /* Buttons i dark mode */
+    --btn-static: #4db5da;       /* normal */
+    --btn-static-hover: #36809a; /* hover */
+    --btn-text: #0b1220;         /* textfärg */
+
+}
+
+

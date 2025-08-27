@@ -1,0 +1,1 @@
+<button className="btn-static">Ansök</button>   ger en blå knapp vid darkmode

@@ -1,0 +1,172 @@
+/* ===== Reset / Bas ===== */
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body {
+    margin: 0;
+    color: var(--text);
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+    background-color: var(--bg);
+    background-image: var(--bg-image);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* ===== Layout ===== */
+.container { max-width: 1120px; margin: 0 auto; padding: 24px; }
+.muted { color: var(--muted); }
+
+/* ===== Cards ===== */
+.card {
+    background: var(--acc-head);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-md);
+}
+
+/* ===== Buttons ===== */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+
+    min-width: 120px;
+    padding: 12px 22px;
+
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+
+    border-radius: var(--radius);   /* ← runda hörn styrs här */
+    border: none;
+    cursor: pointer;
+    transition: background .2s ease, transform .15s ease, box-shadow .2s ease;
+}
+
+/* Primär knapp */
+.btn-primary {
+    background: var(--btn-primary);
+    color: var(--btn-text);
+}
+.btn-primary:hover {
+    background: var(--btn-primary-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 14px rgba(0,0,0,.25);
+}
+.btn-primary:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+
+/* Neutral knapp */
+.btn-neutral {
+    background: var(--btn-neutral);
+    color: var(--btn-neutral-text);
+}
+.btn-neutral:hover {
+    background: var(--btn-neutral-hover);
+}
+
+/* ===== Accordion ===== */
+.accordion {}
+.acc-item {
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+}
+.acc-item + .acc-item { margin-top: 18px; }
+
+.acc-head {
+    position: relative;
+    background: var(--acc-head);
+    padding: 22px 56px 22px 24px;
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: 10px;
+    cursor: pointer;
+    user-select: none;
+    transition: background .15s ease;
+}
+.acc-head:hover { background: var(--acc-head-hover); }
+.acc-open .acc-head { background: var(--acc-head-open); }
+
+.acc-title { font-weight: 800; font-size: 22px; }
+.acc-meta { display: flex; gap: 22px; color: var(--muted); font-size: 14px; }
+
+.chev {
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%) rotate(0deg);
+    transition: transform .2s ease, color .15s ease;
+    color: var(--muted);
+}
+.acc-head:hover .chev { color: var(--chevron-hover); }
+.acc-open .chev { transform: translateY(-50%) rotate(180deg); }
+
+.acc-body {
+    background: var(--acc-body-open);
+    padding: 0 24px 24px;
+    border-top: 1px solid var(--border);
+}
+
+
+/* ===== Buttons (alla bygger på samma bas) ===== */
+.btn,
+.btn-primary,
+.btn-static,
+.btn-neutral {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+
+    min-width: 120px;
+    padding: 12px 22px;
+
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+
+    border-radius: var(--radius);  /* ← rundning */
+    border: none;
+    cursor: pointer;
+    transition: background .2s ease, transform .15s ease, box-shadow .2s ease;
+}
+
+/* Primär blå knapp */
+.btn-primary {
+    background: var(--btn-primary);
+    color: var(--btn-text);
+}
+.btn-primary:hover {
+    background: var(--btn-primary-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 14px rgba(0,0,0,.25);
+}
+.btn-primary:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+
+/* Static (ljusblå / sekundär) */
+.btn-static {
+    background: var(--btn-static);
+    color: var(--btn-text);
+}
+.btn-static:hover {
+    background: var(--btn-primary-hover);
+}
+
+/* Neutral (grå) */
+.btn-neutral {
+    background: var(--btn-neutral);
+    color: var(--btn-neutral-text);
+}
+.btn-neutral:hover {
+    background: var(--btn-neutral-hover);
+}
